@@ -62,7 +62,7 @@ Model Parameters are dependent on the model and changed while learning. On the o
 **13. What do model-based learning algorithms search for? What is the most common strategy they use to succeed? How do they make 
  predictions?**
 
-Model-based algorithms search for the "best model". Common strategies are splitting the datasets, and regularization. They make predictions based on the model, unlike the instance-based learning algorithm which uses a similarity measure.
+Model-based algorithms search for the "best model" by doing minimization. Common strategies are splitting the datasets, and regularization. They make predictions based on the parameters learned by the model, unlike the instance-based learning algorithm which uses a similarity measure.
 
 **14. Can you name four of the main challenges in Machine Learning?**
 
@@ -80,8 +80,8 @@ Algorithm Problems
 
 If the model performs great on the training data but generalizes poorly to new instances, it is overfitting. 
 
-This might be due to the lack of regularization, insufficient data or data mismatch. 
-Thus, increasing regularization, adding more data or checking the train-dev-test sets are the corresponding solutions. 
+This might be due to the complex structure of the model, lack of regularization, insufficient data or data mismatch. 
+Thus, decreasing the features, increasing regularization, adding more data or checking the train-dev-test sets are the corresponding solutions. 
 
 **16. What is a test set, and why would you want to use it?**
 
