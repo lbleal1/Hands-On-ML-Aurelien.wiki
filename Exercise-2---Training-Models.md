@@ -18,8 +18,7 @@ if it consistently goes up, at the very start, there is something wrong with the
 **6. Is it a good idea to stop Mini-batch Gradient Descent immediately when the validation error goes up?** <br>
 No. Mini-batch gradient descent tends to bounce around so the first time it goes up won't be an indication that it's overfitting. 
 
-7. Which Gradient Descent algorithm (among those we discussed) will reach the vicinity of the optimal solution the fastest? Which will
-actually converge? How can you make the others converge as well?
+**7. Which Gradient Descent algorithm (among those we discussed) will reach the vicinity of the optimal solution the fastest? Which will actually converge? How can you make the others converge as well?** <br>
 The fastest might be SGD or Mini-batch. However, SGD bounces a lot than Mini-batch though. We can make them converge by addressing the problems like overfitting and adding enough regularization. 
 
 **8. Suppose you are using Polynomial Regression. You plot the learning curves and you notice that there is a large gap between the training error and the validation error. What is happening? What are three ways to solve this?**
