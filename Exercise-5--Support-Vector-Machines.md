@@ -2,7 +2,7 @@
 The idea here is that aside from the decision boundary itself, there are two margins in both sides.
 
 **2. What is a support vector?** <br>
-This fully determines the decision boundary which is usually at the edge of the margins.
+This fully determines the decision boundary and support vectors are the ones found inside the "street" and also including the ones in the edge of the margins.
 
 **3. Why is it important to scale the inputs when using SVMs?** <br>
 It is important to scale inputs because SVM is sensitive to scales in a sense that if we don't do scaling, the decision boundaries along with the margins may conform to the axis that has greater influence or scale. 
