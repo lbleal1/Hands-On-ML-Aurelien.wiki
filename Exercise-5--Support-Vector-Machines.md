@@ -8,7 +8,8 @@ This fully determines the decision boundary and support vectors are the ones fou
 It is important to scale inputs because SVM is sensitive to scales in a sense that if we don't do scaling, the decision boundaries along with the margins may conform to the axis that has greater influence or scale. 
 
 **4. Can an SVM classifier output a confidence score when it classifies an instance? What about a probability?** <br>
-Both no. It only outputs the resulting class. 
+Confidence score can be computed given the distance between the decision boundary and the test instance. 
+Geron's answer for probability: "If you set probability=True when creating an SVM in Scikit-Learn, then after training it will calibrate the probabilities using Logistic Regression on the SVM’s scores (trained by an additional fivefold cross-validation on the training data). This will add the"
 
 **5. Should you use the primal or the dual form of the SVM problem to train a model on a training set with millions of instances and hundreds of features?** <br>
 Dual.
